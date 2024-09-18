@@ -38,7 +38,7 @@ int getCellPosition(const Grid* grid, unsigned short int x, unsigned short int y
     return x * grid->width + y;
 }
 
-void displayGrid(const Grid* grid) {
+void displayGridAscii(const Grid* grid) {
     clearConsole();
 
     // Print column indices
@@ -74,6 +74,22 @@ void displayGrid(const Grid* grid) {
     printf("  +-------+-------+-------+\n");
 }
 
-void disposeGrid(Grid* grid) {
+void displayGrid(const Grid* grid, SDL_Renderer* renderer) {
+    for(int x = 0; x < grid->width; x++) {
+        for(int y = 0; y < grid->height; y++) {
+            const Cell* cell = getCellAt(grid, x, y);
+            draw(cell, renderer);
+        }
+    }
+}
+
+void disposeGrid(const Grid* grid) {
+    for(int x = 0; x < grid->width; x++) {
+        for(int y = 0; y < grid->height; y++) {
+            const Cell* cell = getCellAt(grid, x, y);
+            disposeCell(cell);
+        }
+    }
+
     free(grid->cells);
 }

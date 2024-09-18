@@ -26,7 +26,6 @@ void checkWin(const Grid* grid, unsigned short int* running) {
         }
     }
 
-    displayGrid(grid);
     printf(k_sudokuSolved);
     *running = 0;
 }

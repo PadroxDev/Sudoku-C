@@ -1,8 +1,24 @@
 #include <SDL.h>
 #include <SDL_ttf.h>
 #include <stdio.h>
+#include <SDL_image.h>
+
 #include "resources.h"
 #include "constants.h"
+#include "Spritesheet.h"
+
+// Spritesheets
+Spritesheet* ss_numbers = NULL;
+SDL_Texture* s_alainSimac = NULL;
+
+void loadSpritesheets() {
+    ss_numbers = (Spritesheet*)malloc(sizeof(Spritesheet));
+    initializeSpritesheet(ss_numbers, "../res/sprites/numbers_spritesheet.png", 32, 32);
+}
+
+void loadSprites(SDL_Renderer* renderer) {
+    s_alainSimac = IMG_LoadTexture(renderer,"../res/sprites/alain_simac.png");
+}
 
 // Fonts
 TTF_Font* f_latoRegular = NULL;
@@ -16,10 +32,20 @@ void loadFonts() {
 }
 
 // Global
-void loadResources() {
+void loadResources(SDL_Renderer* renderer) {
+    loadSpritesheets();
+    loadSprites(renderer);
     loadFonts();
 }
 
 void disposeResources() {
+    // Spritesheets
+    disposeSpritesheet(ss_numbers);
+    free(ss_numbers);
+
+    // Sprites
+    SDL_DestroyTexture(s_alainSimac);
+
+    // Fonts
     TTF_CloseFont(f_latoRegular);
 }

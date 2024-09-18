@@ -40,7 +40,9 @@ add_executable(Alain_Simac_Sudoku src/main.c
         src/Timer.c
         Headers/Timer.h
         src/resources.c
-        Headers/resources.h)
+        Headers/resources.h
+        src/Spritesheet.c
+        Headers/Spritesheet.h)
 
 target_link_libraries(${PROJECT_NAME} SDL2main SDL2)
 target_link_libraries(${PROJECT_NAME} SDL2_ttf)

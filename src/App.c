@@ -2,14 +2,13 @@
 #include <stdio.h>
 #include <SDL_ttf.h>
 #include <SDL_image.h>
+#include <math.h>
 
 #include "constants.h"
 #include "Grid.h"
 #include "App.h"
-
-#include <math.h>
-
 #include "resources.h"
+#include "Spritesheet.h"
 #include "Timer.h"
 
 int initializeApplication(App* app, unsigned int width, unsigned int height) {
@@ -19,6 +18,10 @@ int initializeApplication(App* app, unsigned int width, unsigned int height) {
 
     app->timer = (Timer*)malloc(sizeof(Timer));
     initializeTimer(app->timer);
+
+    app->grid = (Grid*)malloc(sizeof(Grid));
+    initializeGrid(app->grid, k_width, k_height);
+    setupCells(app->grid);
 
     if(SDL_Init(k_sdlInitFlags) < 0) {
         printf("SDL could not initialize! SDL_Error: %s\n", SDL_GetError());
@@ -34,8 +37,6 @@ int initializeApplication(App* app, unsigned int width, unsigned int height) {
         printf("IMG could not initialize! IMG_Error: %s\n", IMG_GetError());
         return EXIT_FAILURE;
     }
-
-    loadResources();
 
     return EXIT_SUCCESS;
 }
@@ -95,6 +96,8 @@ void render(App* app) {
     SDL_SetRenderDrawColor(app->renderer, k_defaultBgColor.r, k_defaultBgColor.g, k_defaultBgColor.b, k_defaultBgColor.a);
     SDL_RenderClear(app->renderer);
 
+    displayGrid(app->grid, app->renderer);
+
     displayFPS(app);
     SDL_RenderPresent(app->renderer);
 }
@@ -122,6 +125,9 @@ void disposeApplication(const App* app) {
 
     if(app->timer != NULL)
         free(app->timer);
+
+    if(app->grid != NULL)
+        free(app->grid);
 
     if(app->renderer != NULL)
         SDL_DestroyRenderer(app->renderer);

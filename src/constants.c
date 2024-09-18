@@ -33,6 +33,7 @@ const SDL_Color c_brown = {165, 42, 42, 255};
 const unsigned short int k_width = 9;
 const unsigned short int k_height = 9;
 const char k_hiddenCellChar = '-';
+const unsigned int k_cellSize = 64;
 
 const unsigned short int k_solvableGrid[9][9] = {
     {4, 8, 1, 7, 5, 3, 9, 6, 2},
@@ -57,6 +58,13 @@ const unsigned short int k_hiddenCells[9][9] = {
     {1, 0, 0, 1, 1, 0, 0, 1, 1},
     {1, 1, 0, 1, 1, 1, 0, 1, 1}
 };
+
+// Board geometry
+const unsigned int k_originX = k_windowWidth * 0.5;
+const unsigned int k_originY = k_windowHeight * 0.5;
+
+const unsigned int k_cellBoardOffsetX = k_cellSize * k_width * 0.5f;
+const unsigned int k_cellBoardOffsetY = k_cellSize * k_height * 0.5f;
 
 // Console prompts
 const char* k_inputPrompt = "\nEnter command (exit, help, rules, CnRn=v): ";

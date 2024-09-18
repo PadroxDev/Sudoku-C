@@ -34,9 +34,17 @@ extern const SDL_Color c_brown;
 extern const unsigned short int k_width;
 extern const unsigned short int k_height;
 extern const char k_hiddenCellChar;
+extern const unsigned int k_cellSize;
 
 extern const unsigned short int k_solvableGrid[9][9];
 extern const unsigned short int k_hiddenCells[9][9];
+
+// Board geometry
+extern const unsigned int k_originX;
+extern const unsigned int k_originY;
+
+extern const unsigned int k_cellBoardOffsetX;
+extern const unsigned int k_cellBoardOffsetY;
 
 // Console prompts
 extern const char* k_inputPrompt;

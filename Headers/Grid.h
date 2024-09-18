@@ -2,6 +2,7 @@
 #define GRID_H
 
 struct Cell;
+struct SDL_Renderer;
 
 typedef struct Grid {
     struct Cell* cells;
@@ -15,8 +16,9 @@ struct Cell* getCellAt(const Grid* grid, unsigned short int x, unsigned short in
 void SetCellValueAt(const Grid* grid, unsigned short int x, unsigned short int y, unsigned short int value);
 int getCellPosition(const Grid* grid, unsigned short int x, unsigned short int y);
 
-void displayGrid(const Grid* grid);
+void displayGridAscii(const Grid* grid);
+void displayGrid(const Grid* grid, struct SDL_Renderer* renderer);
 
-void disposeGrid(Grid* grid);
+void disposeGrid(const Grid* grid);
 
 #endif //GRID_H
