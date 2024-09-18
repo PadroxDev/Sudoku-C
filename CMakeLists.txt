@@ -5,12 +5,22 @@ set(CMAKE_C_STANDARD 99)
 
 set(SDL2_INCLUDE_DIR "D:/Plugins/C/SDL2-2.30.7/include")
 set(SDL2_LIB_DIR "D:/Plugins/C/SDL2-2.30.7/lib/x64")
+set(SDL2_TTF_INCLUDE_DIR "D:/Plugins/C/SDL2_ttf-2.22.0/include")
+set(SDL2_TTF_LIB_DIR "D:/Plugins/C/SDL2_ttf-2.22.0/lib/x64")
+set(SDL2_IMAGE_INCLUDE_DIR "D:/Plugins/C/SDL2_image-2.8.2/include")
+set(SDL2_IMAGE_LIB_DIR "D:/Plugins/C/SDL2_image-2.8.2/lib/x64")
 
 # Include sub-folders
 include_directories(Headers)
 
 include_directories(${SDL2_INCLUDE_DIR})
 link_directories(${SDL2_LIB_DIR})
+
+include_directories(${SDL2_TTF_INCLUDE_DIR})
+link_directories(${SDL2_TTF_LIB_DIR})
+
+include_directories(${SDL2_IMAGE_INCLUDE_DIR})
+link_directories(${SDL2_IMAGE_LIB_DIR})
 
 add_executable(Alain_Simac_Sudoku src/main.c
         src/Cell.c
@@ -28,6 +38,10 @@ add_executable(Alain_Simac_Sudoku src/main.c
         src/App.c
         Headers/App.h
         src/Timer.c
-        Headers/Timer.h)
+        Headers/Timer.h
+        src/resources.c
+        Headers/resources.h)
 
 target_link_libraries(${PROJECT_NAME} SDL2main SDL2)
+target_link_libraries(${PROJECT_NAME} SDL2_ttf)
+target_link_libraries(${PROJECT_NAME} SDL2_image)

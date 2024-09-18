@@ -10,6 +10,8 @@ typedef struct Timer {
     double deltaTime;
     double unscaledDeltaTime;
     double timeScale;
+    double fpsCount;
+    double refreshTimer;
 } Timer;
 
 void initializeTimer(Timer* timer);

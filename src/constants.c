@@ -1,14 +1,33 @@
+#include <SDL_image.h>
 #include "constants.h"
 
 // App
 const unsigned int k_windowWidth = 1080;
 const unsigned int k_windowHeight = 720;
+const float k_fpsDisplayRate = 0.05f;
 
 const Uint32 k_sdlInitFlags = SDL_INIT_VIDEO | SDL_INIT_TIMER;
-const Uint32 k_windowFlags = SDL_WINDOW_SHOWN | SDL_WINDOW_BORDERLESS;
+const Uint32 k_windowFlags = SDL_WINDOW_SHOWN;
 const Uint32 k_rendererFlags = SDL_RENDERER_ACCELERATED | SDL_RENDERER_PRESENTVSYNC;
+const Uint32 k_imageInitFlags = IMG_INIT_PNG | IMG_INIT_JPG;
 
-const SDL_Color k_defaultBgColor = {0, 0, 0, 255};
+const SDL_Color k_defaultBgColor = {50, 50, 50, 255};
+
+// Fonts
+const unsigned short int k_fontSize = 24;
+
+// Colors
+const SDL_Color c_white = {255, 255, 255, 255};
+const SDL_Color c_black = {0, 0, 0, 255};
+const SDL_Color c_red = {255, 0, 0, 255};
+const SDL_Color c_green = {0, 255, 0, 255};
+const SDL_Color c_blue = {0, 0, 255, 255};
+const SDL_Color c_yellow = {255, 255, 0, 255};
+const SDL_Color c_orange = {255, 165, 0, 255};
+const SDL_Color c_purple = {128, 0, 128, 255};
+const SDL_Color c_pink = {255, 192, 203, 255};
+const SDL_Color c_cyan = {0, 255, 255, 255};
+const SDL_Color c_brown = {165, 42, 42, 255};
 
 // Sudoku
 const unsigned short int k_width = 9;

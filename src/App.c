@@ -1,22 +1,41 @@
 #include <SDL.h>
 #include <stdio.h>
+#include <SDL_ttf.h>
+#include <SDL_image.h>
 
 #include "constants.h"
 #include "Grid.h"
 #include "App.h"
+
+#include <math.h>
+
+#include "resources.h"
 #include "Timer.h"
 
 int initializeApplication(App* app, unsigned int width, unsigned int height) {
     app->width = width;
     app->height = height;
     app->b_running = 0;
+
+    app->timer = (Timer*)malloc(sizeof(Timer));
     initializeTimer(app->timer);
-    app->bgColor = k_defaultBgColor;
 
     if(SDL_Init(k_sdlInitFlags) < 0) {
         printf("SDL could not initialize! SDL_Error: %s\n", SDL_GetError());
         return EXIT_FAILURE;
     }
+
+    if(TTF_Init() == -1) {
+        printf("TTF could not initialize! TTF_Error: %s\n", TTF_GetError());
+        return EXIT_FAILURE;
+    }
+
+    if(IMG_Init(k_imageInitFlags) == 0) {
+        printf("IMG could not initialize! IMG_Error: %s\n", IMG_GetError());
+        return EXIT_FAILURE;
+    }
+
+    loadResources();
 
     return EXIT_SUCCESS;
 }
@@ -45,19 +64,8 @@ int createRenderer(App* app) {
     return EXIT_SUCCESS;
 }
 
-void disposeApplication(const App* app) {
-    disposeGrid(app->grid);
-
-    if(app->renderer != NULL)
-        SDL_DestroyRenderer(app->renderer);
-
-    if(app->window)
-        SDL_DestroyWindow(app->window);
-
-    SDL_Quit();
-}
-
 void run(App* app) {
+    app->b_running = 1;
     while(app->b_running) {
         tickTimer(app->timer);
         handleEvents(app);
@@ -80,12 +88,49 @@ void handleEvents(App* app) {
 }
 
 void update(App* app) {
-    printf("%f", app->timer->deltaTime);
+
 }
 
 void render(App* app) {
-    SDL_SetRenderDrawColor(app->renderer, app->bgColor.r,app->bgColor.g, app->bgColor.b, app->bgColor.a);
+    SDL_SetRenderDrawColor(app->renderer, k_defaultBgColor.r, k_defaultBgColor.g, k_defaultBgColor.b, k_defaultBgColor.a);
     SDL_RenderClear(app->renderer);
 
+    displayFPS(app);
     SDL_RenderPresent(app->renderer);
+}
+
+void displayFPS(App* app) {
+    char fpsStr[20];
+    sprintf(fpsStr, "%.2f", app->timer->fpsCount);
+
+    app->fpsSurface = TTF_RenderText_Blended(f_latoLight, fpsStr, c_white);
+    app->fpsTexture = SDL_CreateTextureFromSurface(app->renderer, app->fpsSurface);
+
+    SDL_Rect fpsRect = {0, 0, app->fpsSurface->w, app->fpsSurface->h};
+    SDL_RenderCopy(app->renderer, app->fpsTexture, NULL, &fpsRect);
+}
+
+void disposeApplication(const App* app) {
+    if(app->fpsSurface != NULL)
+        SDL_FreeSurface(app->fpsSurface);
+
+    if(app->fpsTexture != NULL)
+        SDL_DestroyTexture(app->fpsTexture);
+
+    if(app->grid != NULL)
+        disposeGrid(app->grid);
+
+    if(app->timer != NULL)
+        free(app->timer);
+
+    if(app->renderer != NULL)
+        SDL_DestroyRenderer(app->renderer);
+
+    if(app->window)
+        SDL_DestroyWindow(app->window);
+
+    disposeResources();
+
+    TTF_Quit();
+    SDL_Quit();
 }

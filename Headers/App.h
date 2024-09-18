@@ -5,17 +5,21 @@ struct Grid;
 struct Timer;
 struct SDL_Window;
 struct SDL_Renderer;
-struct SDL_Color;
+struct SDL_Surface;
+struct SDL_Texture;
 
 typedef struct App {
-    struct SDL_Window* window;
-    struct SDL_Renderer* renderer;
     unsigned int width, height;
     unsigned short int b_running;
-    struct SDL_Color bgColor;
 
-    struct Grid* grid;
+    SDL_Window* window;
+    SDL_Renderer* renderer;
+
     struct Timer* timer;
+    struct Grid* grid;
+
+    SDL_Surface* fpsSurface;
+    SDL_Texture* fpsTexture;
 } App;
 
 int initializeApplication(App* app, unsigned int width, unsigned int height);
@@ -26,6 +30,7 @@ void run(App* app);
 void handleEvents(App* app);
 void update(App* app);
 void render(App* app);
+void displayFPS(App* app);
 
 void disposeApplication(const App* app);
 

@@ -1,17 +1,34 @@
 #ifndef CONSTANTS_H
 #define CONSTANTS_H
-#include <stdint.h>
 #include <SDL.h>
 
 // App
 extern const unsigned int k_windowWidth;
 extern const unsigned int k_windowHeight;
+extern const float k_fpsDisplayRate;
 
 extern const Uint32 k_sdlInitFlags;
+extern const Uint32 k_imageInitFlags;
 extern const Uint32 k_windowFlags;
 extern const Uint32 k_rendererFlags;
 
 extern const SDL_Color k_defaultBgColor;
+
+// Fonts
+extern const unsigned short int k_fontSize;
+
+// Colors
+extern const SDL_Color c_white;
+extern const SDL_Color c_black;
+extern const SDL_Color c_red;
+extern const SDL_Color c_green;
+extern const SDL_Color c_blue;
+extern const SDL_Color c_yellow;
+extern const SDL_Color c_orange;
+extern const SDL_Color c_purple;
+extern const SDL_Color c_pink;
+extern const SDL_Color c_cyan;
+extern const SDL_Color c_brown;
 
 // Sudoku
 extern const unsigned short int k_width;
@@ -21,6 +38,7 @@ extern const char k_hiddenCellChar;
 extern const unsigned short int k_solvableGrid[9][9];
 extern const unsigned short int k_hiddenCells[9][9];
 
+// Console prompts
 extern const char* k_inputPrompt;
 extern const char* k_invalidCommandPrompt;
 extern const char* k_wrongGuessPrompt;

@@ -52,63 +52,70 @@ build cmake_object_order_depends_target_Alain_Simac_Sudoku: phony || .
 build CMakeFiles/Alain_Simac_Sudoku.dir/src/main.c.obj: C_COMPILER__Alain_Simac_Sudoku_unscanned_Debug D$:/Projets/RUBIKA/C/Alain_Simac_Sudoku/src/main.c || cmake_object_order_depends_target_Alain_Simac_Sudoku
   DEP_FILE = CMakeFiles\Alain_Simac_Sudoku.dir\src\main.c.obj.d
   FLAGS = -g -std=gnu99 -fdiagnostics-color=always
-  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include
+  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include -ID:/Plugins/C/SDL2_ttf-2.22.0/include -ID:/Plugins/C/SDL2_image-2.8.2/include
   OBJECT_DIR = CMakeFiles\Alain_Simac_Sudoku.dir
   OBJECT_FILE_DIR = CMakeFiles\Alain_Simac_Sudoku.dir\src
 
 build CMakeFiles/Alain_Simac_Sudoku.dir/src/Cell.c.obj: C_COMPILER__Alain_Simac_Sudoku_unscanned_Debug D$:/Projets/RUBIKA/C/Alain_Simac_Sudoku/src/Cell.c || cmake_object_order_depends_target_Alain_Simac_Sudoku
   DEP_FILE = CMakeFiles\Alain_Simac_Sudoku.dir\src\Cell.c.obj.d
   FLAGS = -g -std=gnu99 -fdiagnostics-color=always
-  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include
+  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include -ID:/Plugins/C/SDL2_ttf-2.22.0/include -ID:/Plugins/C/SDL2_image-2.8.2/include
   OBJECT_DIR = CMakeFiles\Alain_Simac_Sudoku.dir
   OBJECT_FILE_DIR = CMakeFiles\Alain_Simac_Sudoku.dir\src
 
 build CMakeFiles/Alain_Simac_Sudoku.dir/src/Grid.c.obj: C_COMPILER__Alain_Simac_Sudoku_unscanned_Debug D$:/Projets/RUBIKA/C/Alain_Simac_Sudoku/src/Grid.c || cmake_object_order_depends_target_Alain_Simac_Sudoku
   DEP_FILE = CMakeFiles\Alain_Simac_Sudoku.dir\src\Grid.c.obj.d
   FLAGS = -g -std=gnu99 -fdiagnostics-color=always
-  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include
+  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include -ID:/Plugins/C/SDL2_ttf-2.22.0/include -ID:/Plugins/C/SDL2_image-2.8.2/include
   OBJECT_DIR = CMakeFiles\Alain_Simac_Sudoku.dir
   OBJECT_FILE_DIR = CMakeFiles\Alain_Simac_Sudoku.dir\src
 
 build CMakeFiles/Alain_Simac_Sudoku.dir/src/constants.c.obj: C_COMPILER__Alain_Simac_Sudoku_unscanned_Debug D$:/Projets/RUBIKA/C/Alain_Simac_Sudoku/src/constants.c || cmake_object_order_depends_target_Alain_Simac_Sudoku
   DEP_FILE = CMakeFiles\Alain_Simac_Sudoku.dir\src\constants.c.obj.d
   FLAGS = -g -std=gnu99 -fdiagnostics-color=always
-  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include
+  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include -ID:/Plugins/C/SDL2_ttf-2.22.0/include -ID:/Plugins/C/SDL2_image-2.8.2/include
   OBJECT_DIR = CMakeFiles\Alain_Simac_Sudoku.dir
   OBJECT_FILE_DIR = CMakeFiles\Alain_Simac_Sudoku.dir\src
 
 build CMakeFiles/Alain_Simac_Sudoku.dir/src/helpers.c.obj: C_COMPILER__Alain_Simac_Sudoku_unscanned_Debug D$:/Projets/RUBIKA/C/Alain_Simac_Sudoku/src/helpers.c || cmake_object_order_depends_target_Alain_Simac_Sudoku
   DEP_FILE = CMakeFiles\Alain_Simac_Sudoku.dir\src\helpers.c.obj.d
   FLAGS = -g -std=gnu99 -fdiagnostics-color=always
-  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include
+  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include -ID:/Plugins/C/SDL2_ttf-2.22.0/include -ID:/Plugins/C/SDL2_image-2.8.2/include
   OBJECT_DIR = CMakeFiles\Alain_Simac_Sudoku.dir
   OBJECT_FILE_DIR = CMakeFiles\Alain_Simac_Sudoku.dir\src
 
 build CMakeFiles/Alain_Simac_Sudoku.dir/src/gameRules.c.obj: C_COMPILER__Alain_Simac_Sudoku_unscanned_Debug D$:/Projets/RUBIKA/C/Alain_Simac_Sudoku/src/gameRules.c || cmake_object_order_depends_target_Alain_Simac_Sudoku
   DEP_FILE = CMakeFiles\Alain_Simac_Sudoku.dir\src\gameRules.c.obj.d
   FLAGS = -g -std=gnu99 -fdiagnostics-color=always
-  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include
+  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include -ID:/Plugins/C/SDL2_ttf-2.22.0/include -ID:/Plugins/C/SDL2_image-2.8.2/include
   OBJECT_DIR = CMakeFiles\Alain_Simac_Sudoku.dir
   OBJECT_FILE_DIR = CMakeFiles\Alain_Simac_Sudoku.dir\src
 
 build CMakeFiles/Alain_Simac_Sudoku.dir/src/input.c.obj: C_COMPILER__Alain_Simac_Sudoku_unscanned_Debug D$:/Projets/RUBIKA/C/Alain_Simac_Sudoku/src/input.c || cmake_object_order_depends_target_Alain_Simac_Sudoku
   DEP_FILE = CMakeFiles\Alain_Simac_Sudoku.dir\src\input.c.obj.d
   FLAGS = -g -std=gnu99 -fdiagnostics-color=always
-  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include
+  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include -ID:/Plugins/C/SDL2_ttf-2.22.0/include -ID:/Plugins/C/SDL2_image-2.8.2/include
   OBJECT_DIR = CMakeFiles\Alain_Simac_Sudoku.dir
   OBJECT_FILE_DIR = CMakeFiles\Alain_Simac_Sudoku.dir\src
 
 build CMakeFiles/Alain_Simac_Sudoku.dir/src/App.c.obj: C_COMPILER__Alain_Simac_Sudoku_unscanned_Debug D$:/Projets/RUBIKA/C/Alain_Simac_Sudoku/src/App.c || cmake_object_order_depends_target_Alain_Simac_Sudoku
   DEP_FILE = CMakeFiles\Alain_Simac_Sudoku.dir\src\App.c.obj.d
   FLAGS = -g -std=gnu99 -fdiagnostics-color=always
-  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include
+  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include -ID:/Plugins/C/SDL2_ttf-2.22.0/include -ID:/Plugins/C/SDL2_image-2.8.2/include
   OBJECT_DIR = CMakeFiles\Alain_Simac_Sudoku.dir
   OBJECT_FILE_DIR = CMakeFiles\Alain_Simac_Sudoku.dir\src
 
 build CMakeFiles/Alain_Simac_Sudoku.dir/src/Timer.c.obj: C_COMPILER__Alain_Simac_Sudoku_unscanned_Debug D$:/Projets/RUBIKA/C/Alain_Simac_Sudoku/src/Timer.c || cmake_object_order_depends_target_Alain_Simac_Sudoku
   DEP_FILE = CMakeFiles\Alain_Simac_Sudoku.dir\src\Timer.c.obj.d
   FLAGS = -g -std=gnu99 -fdiagnostics-color=always
-  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include
+  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include -ID:/Plugins/C/SDL2_ttf-2.22.0/include -ID:/Plugins/C/SDL2_image-2.8.2/include
+  OBJECT_DIR = CMakeFiles\Alain_Simac_Sudoku.dir
+  OBJECT_FILE_DIR = CMakeFiles\Alain_Simac_Sudoku.dir\src
+
+build CMakeFiles/Alain_Simac_Sudoku.dir/src/resources.c.obj: C_COMPILER__Alain_Simac_Sudoku_unscanned_Debug D$:/Projets/RUBIKA/C/Alain_Simac_Sudoku/src/resources.c || cmake_object_order_depends_target_Alain_Simac_Sudoku
+  DEP_FILE = CMakeFiles\Alain_Simac_Sudoku.dir\src\resources.c.obj.d
+  FLAGS = -g -std=gnu99 -fdiagnostics-color=always
+  INCLUDES = -ID:/Projets/RUBIKA/C/Alain_Simac_Sudoku/Headers -ID:/Plugins/C/SDL2-2.30.7/include -ID:/Plugins/C/SDL2_ttf-2.22.0/include -ID:/Plugins/C/SDL2_image-2.8.2/include
   OBJECT_DIR = CMakeFiles\Alain_Simac_Sudoku.dir
   OBJECT_FILE_DIR = CMakeFiles\Alain_Simac_Sudoku.dir\src
 
@@ -120,10 +127,10 @@ build CMakeFiles/Alain_Simac_Sudoku.dir/src/Timer.c.obj: C_COMPILER__Alain_Simac
 #############################################
 # Link the executable Alain_Simac_Sudoku.exe
 
-build Alain_Simac_Sudoku.exe: C_EXECUTABLE_LINKER__Alain_Simac_Sudoku_Debug CMakeFiles/Alain_Simac_Sudoku.dir/src/main.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/Cell.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/Grid.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/constants.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/helpers.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/gameRules.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/input.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/App.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/Timer.c.obj
+build Alain_Simac_Sudoku.exe: C_EXECUTABLE_LINKER__Alain_Simac_Sudoku_Debug CMakeFiles/Alain_Simac_Sudoku.dir/src/main.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/Cell.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/Grid.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/constants.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/helpers.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/gameRules.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/input.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/App.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/Timer.c.obj CMakeFiles/Alain_Simac_Sudoku.dir/src/resources.c.obj
   FLAGS = -g
-  LINK_LIBRARIES = -lSDL2main  -lSDL2  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
-  LINK_PATH = -LD:/Plugins/C/SDL2-2.30.7/lib/x64
+  LINK_LIBRARIES = -lSDL2main  -lSDL2  -lSDL2_ttf  -lSDL2_image  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  LINK_PATH = -LD:/Plugins/C/SDL2-2.30.7/lib/x64   -LD:/Plugins/C/SDL2_ttf-2.22.0/lib/x64   -LD:/Plugins/C/SDL2_image-2.8.2/lib/x64
   OBJECT_DIR = CMakeFiles\Alain_Simac_Sudoku.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
