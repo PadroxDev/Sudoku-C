@@ -47,28 +47,28 @@ void onKeyDown(const InputHandler* inputHandler, const SDL_KeyboardEvent* keyEve
             break;
         case SDLK_2:
             trySetValueFromCell(inputHandler->selectedCell, 2);
-        break;
+            break;
         case SDLK_3:
             trySetValueFromCell(inputHandler->selectedCell, 3);
-        break;
+            break;
         case SDLK_4:
             trySetValueFromCell(inputHandler->selectedCell, 4);
-        break;
+            break;
         case SDLK_5:
             trySetValueFromCell(inputHandler->selectedCell, 5);
-        break;
+            break;
         case SDLK_6:
             trySetValueFromCell(inputHandler->selectedCell, 6);
-        break;
+            break;
         case SDLK_7:
             trySetValueFromCell(inputHandler->selectedCell, 7);
-        break;
+            break;
         case SDLK_8:
             trySetValueFromCell(inputHandler->selectedCell, 8);
-        break;
+            break;
         case SDLK_9:
             trySetValueFromCell(inputHandler->selectedCell, 9);
-        break;
+            break;
         default:
             break;
     }
