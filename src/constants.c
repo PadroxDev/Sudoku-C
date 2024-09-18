@@ -66,6 +66,12 @@ const unsigned int k_originY = k_windowHeight * 0.5;
 const unsigned int k_cellBoardOffsetX = k_cellSize * k_width * 0.5f;
 const unsigned int k_cellBoardOffsetY = k_cellSize * k_height * 0.5f;
 
+const unsigned int k_offsetOriginX = k_originX - k_cellBoardOffsetX;
+const unsigned int k_offsetOriginY = k_originY - k_cellBoardOffsetY;
+
+const unsigned int k_absoluteX = k_offsetOriginX + k_cellSize * k_width;
+const unsigned int k_absoluteY = k_offsetOriginY + k_cellSize * k_height;
+
 // Console prompts
 const char* k_inputPrompt = "\nEnter command (exit, help, rules, CnRn=v): ";
 const char* k_invalidCommandPrompt = "Invalid command. Please try again.\n";

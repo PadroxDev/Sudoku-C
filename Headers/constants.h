@@ -46,6 +46,12 @@ extern const unsigned int k_originY;
 extern const unsigned int k_cellBoardOffsetX;
 extern const unsigned int k_cellBoardOffsetY;
 
+extern const unsigned int k_offsetOriginX;
+extern const unsigned int k_offsetOriginY;
+
+extern const unsigned int k_absoluteX;
+extern const unsigned int k_absoluteY;
+
 // Console prompts
 extern const char* k_inputPrompt;
 extern const char* k_invalidCommandPrompt;

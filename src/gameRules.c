@@ -8,6 +8,10 @@ int trySetValue(const Grid* grid, unsigned short int x, unsigned short int y,
     unsigned short int value) {
 
     Cell* cell = getCellAt(grid, x, y);
+    return trySetValueFromCell(cell, value);
+}
+
+int trySetValueFromCell(Cell* cell, unsigned short int value) {
     if(!cell->hidden) return 0;
 
     if(cell->value == value) {

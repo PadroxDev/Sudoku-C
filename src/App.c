@@ -7,8 +7,9 @@
 #include "constants.h"
 #include "Grid.h"
 #include "App.h"
+
+#include "InputHandler.h"
 #include "resources.h"
-#include "Spritesheet.h"
 #include "Timer.h"
 
 int initializeApplication(App* app, unsigned int width, unsigned int height) {
@@ -22,6 +23,9 @@ int initializeApplication(App* app, unsigned int width, unsigned int height) {
     app->grid = (Grid*)malloc(sizeof(Grid));
     initializeGrid(app->grid, k_width, k_height);
     setupCells(app->grid);
+
+    app->input = (InputHandler*)malloc(sizeof(InputHandler));
+    initializeInputHandler(app->input, app->grid);
 
     if(SDL_Init(k_sdlInitFlags) < 0) {
         printf("SDL could not initialize! SDL_Error: %s\n", SDL_GetError());
@@ -82,6 +86,12 @@ void handleEvents(App* app) {
             case SDL_QUIT:
                 app->b_running = 0;
                 break;
+            case SDL_MOUSEBUTTONDOWN:
+                onMouseDown(app->input, &event.button);
+                break;
+            case SDL_KEYDOWN:
+                onKeyDown(app->input, &event.key);
+                break;
             default:
                 break;
         }
@@ -120,14 +130,16 @@ void disposeApplication(const App* app) {
     if(app->fpsTexture != NULL)
         SDL_DestroyTexture(app->fpsTexture);
 
-    if(app->grid != NULL)
+    if(app->input != NULL)
+        free(app->input);
+
+    if(app->grid != NULL) {
         disposeGrid(app->grid);
+        free(app->grid);
+    }
 
     if(app->timer != NULL)
         free(app->timer);
-
-    if(app->grid != NULL)
-        free(app->grid);
 
     if(app->renderer != NULL)
         SDL_DestroyRenderer(app->renderer);
@@ -138,5 +150,6 @@ void disposeApplication(const App* app) {
     disposeResources();
 
     TTF_Quit();
+    IMG_Quit();
     SDL_Quit();
 }

@@ -17,8 +17,8 @@ void initializeCell(Cell* cell, unsigned short int value, unsigned short int x, 
 
     cell->rect = (SDL_Rect*) malloc(sizeof(SDL_Rect));
 
-    cell->rect->x = k_originX + x * k_cellSize - k_cellBoardOffsetX;
-    cell->rect->y = k_originY + y * k_cellSize - k_cellBoardOffsetY;
+    cell->rect->x = k_offsetOriginX + x * k_cellSize;
+    cell->rect->y = k_offsetOriginY + y * k_cellSize;
     cell->rect->w = k_cellSize;
     cell->rect->h = k_cellSize;
 
@@ -35,6 +35,14 @@ void draw(const Cell* cell, SDL_Renderer* renderer) {
     } else {
         drawSpriteAtIndexOnRenderer(ss_numbers, renderer, cell->value-1, cell->rect);
     }
+}
+
+void selectCell(Cell* cell) {
+    cell->rect->y -= 15;
+}
+
+void deselectCell(Cell* cell) {
+    cell->rect->y += 15;
 }
 
 void printCell(const Cell* cell) {

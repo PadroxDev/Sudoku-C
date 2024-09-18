@@ -3,6 +3,7 @@
 
 struct Grid;
 struct Timer;
+struct InputHandler;
 struct SDL_Window;
 struct SDL_Renderer;
 struct SDL_Surface;
@@ -16,6 +17,7 @@ typedef struct App {
     SDL_Renderer* renderer;
 
     struct Timer* timer;
+    struct InputHandler* input;
     struct Grid* grid;
 
     SDL_Surface* fpsSurface;

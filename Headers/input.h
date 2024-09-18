@@ -27,4 +27,6 @@ void executeCommand(InputPayload* payload, const struct Grid* grid, unsigned sho
 
 void resetInputPayload(InputPayload* payload);
 
+
+
 #endif //INPUT_H
