@@ -13,4 +13,6 @@ unsigned short int charToInt(char c);
 int isInBoardBounds(int x, int y);
 Cell* getCellAtPoint(const Grid* grid, const SDL_Point* point);
 
+float lerp(float a, float b, float t);
+
 #endif //HELPERS_H

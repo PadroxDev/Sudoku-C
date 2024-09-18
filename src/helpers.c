@@ -28,3 +28,7 @@ Cell* getCellAtPoint(const Grid* grid, const SDL_Point* point) {
 
     return NULL;
 }
+
+float lerp(float a, float b, float t) {
+    return a + t * (b - a);
+}

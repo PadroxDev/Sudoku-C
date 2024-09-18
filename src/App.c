@@ -8,6 +8,8 @@
 #include "Grid.h"
 #include "App.h"
 
+#include "easingStyles.h"
+#include "helpers.h"
 #include "InputHandler.h"
 #include "resources.h"
 #include "Timer.h"
@@ -98,9 +100,7 @@ void handleEvents(App* app) {
     }
 }
 
-void update(App* app) {
-
-}
+void update(App* app) {}
 
 void render(App* app) {
     SDL_SetRenderDrawColor(app->renderer, k_defaultBgColor.r, k_defaultBgColor.g, k_defaultBgColor.b, k_defaultBgColor.a);

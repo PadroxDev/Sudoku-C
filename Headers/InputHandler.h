@@ -14,6 +14,6 @@ typedef struct InputHandler {
 void initializeInputHandler(InputHandler* inputHandler, Grid* grid);
 
 void onMouseDown(InputHandler* inputHandler, const SDL_MouseButtonEvent* mouseEvent);
-void onKeyDown(InputHandler* inputHandler, const SDL_KeyboardEvent* keyEvent);
+void onKeyDown(const InputHandler* inputHandler, const SDL_KeyboardEvent* keyEvent);
 
 #endif //INPUTHANDLER_H

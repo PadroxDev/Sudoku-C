@@ -195,6 +195,9 @@ CMakeFiles/Alain_Simac_Sudoku.dir/src/App.c.obj: \
  D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/constants.h \
  D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/Grid.h \
  D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/App.h \
+ D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/easingStyles.h \
+ D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/helpers.h \
+ D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/constants.h \
  D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/InputHandler.h \
  D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/resources.h \
  D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/Timer.h

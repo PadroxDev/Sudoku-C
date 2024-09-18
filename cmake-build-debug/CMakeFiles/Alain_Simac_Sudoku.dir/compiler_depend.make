@@ -196,6 +196,8 @@ CMakeFiles/Alain_Simac_Sudoku.dir/src/App.c.obj: D:/RUBIKA/C/Alain_Simac_Sudoku/
   D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/InputHandler.h \
   D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/Timer.h \
   D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/constants.h \
+  D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/easingStyles.h \
+  D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/helpers.h \
   D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/resources.h
 
 CMakeFiles/Alain_Simac_Sudoku.dir/src/Cell.c.obj: D:/RUBIKA/C/Alain_Simac_Sudoku/src/Cell.c \
@@ -1339,6 +1341,17 @@ CMakeFiles/Alain_Simac_Sudoku.dir/src/constants.c.obj: D:/RUBIKA/C/Alain_Simac_S
   D:/Plugins/C/SDL2_image-2.8.2/include/SDL_image.h \
   D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/constants.h
 
+CMakeFiles/Alain_Simac_Sudoku.dir/src/easingStyles.c.obj: D:/RUBIKA/C/Alain_Simac_Sudoku/src/easingStyles.c \
+  C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/x86_64-w64-mingw32/include/_mingw.h \
+  C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/x86_64-w64-mingw32/include/_mingw_mac.h \
+  C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/x86_64-w64-mingw32/include/_mingw_secapi.h \
+  C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/x86_64-w64-mingw32/include/corecrt.h \
+  C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/x86_64-w64-mingw32/include/crtdefs.h \
+  C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/x86_64-w64-mingw32/include/math.h \
+  C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
+  C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/x86_64-w64-mingw32/include/vadefs.h \
+  D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/easingStyles.h
+
 CMakeFiles/Alain_Simac_Sudoku.dir/src/gameRules.c.obj: D:/RUBIKA/C/Alain_Simac_Sudoku/src/gameRules.c \
   C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/adxintrin.h \
   C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/ammintrin.h \
@@ -2446,6 +2459,8 @@ C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/x86_64-w64-mingw32/include
 
 C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/enqcmdintrin.h:
 
+D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/easingStyles.h:
+
 C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/fma4intrin.h:
 
 C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/fmaintrin.h:
@@ -2712,11 +2727,11 @@ D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/Grid.h:
 
 D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/InputHandler.h:
 
+D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/helpers.h:
+
 D:/RUBIKA/C/Alain_Simac_Sudoku/src/Cell.c:
 
 D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/Spritesheet.h:
-
-D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/helpers.h:
 
 D:/RUBIKA/C/Alain_Simac_Sudoku/src/InputHandler.c:
 
@@ -2725,5 +2740,7 @@ D:/RUBIKA/C/Alain_Simac_Sudoku/Headers/gameRules.h:
 D:/RUBIKA/C/Alain_Simac_Sudoku/src/Spritesheet.c:
 
 D:/RUBIKA/C/Alain_Simac_Sudoku/src/Timer.c:
+
+D:/RUBIKA/C/Alain_Simac_Sudoku/src/easingStyles.c:
 
 C:/Program\ Files/JetBrains/CLion\ 2024.2.1/bin/mingw/x86_64-w64-mingw32/include/sec_api/string_s.h:

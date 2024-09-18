@@ -44,7 +44,9 @@ add_executable(Alain_Simac_Sudoku src/main.c
         src/Spritesheet.c
         Headers/Spritesheet.h
         src/InputHandler.c
-        Headers/InputHandler.h)
+        Headers/InputHandler.h
+        src/easingStyles.c
+        Headers/easingStyles.h)
 
 target_link_libraries(${PROJECT_NAME} SDL2main SDL2)
 target_link_libraries(${PROJECT_NAME} SDL2_ttf)

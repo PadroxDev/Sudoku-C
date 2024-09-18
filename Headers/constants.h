@@ -2,6 +2,9 @@
 #define CONSTANTS_H
 #include <SDL.h>
 
+// ABSOLUTE
+extern const double k_pi;
+
 // App
 extern const unsigned int k_windowWidth;
 extern const unsigned int k_windowHeight;

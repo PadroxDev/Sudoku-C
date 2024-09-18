@@ -16,6 +16,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/Alain_Simac_Sudoku.dir/src/Timer.c.obj.d"
   "CMakeFiles/Alain_Simac_Sudoku.dir/src/constants.c.obj"
   "CMakeFiles/Alain_Simac_Sudoku.dir/src/constants.c.obj.d"
+  "CMakeFiles/Alain_Simac_Sudoku.dir/src/easingStyles.c.obj"
+  "CMakeFiles/Alain_Simac_Sudoku.dir/src/easingStyles.c.obj.d"
   "CMakeFiles/Alain_Simac_Sudoku.dir/src/gameRules.c.obj"
   "CMakeFiles/Alain_Simac_Sudoku.dir/src/gameRules.c.obj.d"
   "CMakeFiles/Alain_Simac_Sudoku.dir/src/helpers.c.obj"

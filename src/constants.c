@@ -1,6 +1,9 @@
 #include <SDL_image.h>
 #include "constants.h"
 
+// ABSOLUTE
+const double k_pi = 3.141592653589793;
+
 // App
 const unsigned int k_windowWidth = 1080;
 const unsigned int k_windowHeight = 720;

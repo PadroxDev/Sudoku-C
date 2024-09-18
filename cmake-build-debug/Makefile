@@ -296,6 +296,30 @@ src/constants.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Alain_Simac_Sudoku.dir\build.make CMakeFiles/Alain_Simac_Sudoku.dir/src/constants.c.s
 .PHONY : src/constants.c.s
 
+src/easingStyles.obj: src/easingStyles.c.obj
+.PHONY : src/easingStyles.obj
+
+# target to build an object file
+src/easingStyles.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Alain_Simac_Sudoku.dir\build.make CMakeFiles/Alain_Simac_Sudoku.dir/src/easingStyles.c.obj
+.PHONY : src/easingStyles.c.obj
+
+src/easingStyles.i: src/easingStyles.c.i
+.PHONY : src/easingStyles.i
+
+# target to preprocess a source file
+src/easingStyles.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Alain_Simac_Sudoku.dir\build.make CMakeFiles/Alain_Simac_Sudoku.dir/src/easingStyles.c.i
+.PHONY : src/easingStyles.c.i
+
+src/easingStyles.s: src/easingStyles.c.s
+.PHONY : src/easingStyles.s
+
+# target to generate assembly for a file
+src/easingStyles.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Alain_Simac_Sudoku.dir\build.make CMakeFiles/Alain_Simac_Sudoku.dir/src/easingStyles.c.s
+.PHONY : src/easingStyles.c.s
+
 src/gameRules.obj: src/gameRules.c.obj
 .PHONY : src/gameRules.obj
 
@@ -446,6 +470,9 @@ help:
 	@echo ... src/constants.obj
 	@echo ... src/constants.i
 	@echo ... src/constants.s
+	@echo ... src/easingStyles.obj
+	@echo ... src/easingStyles.i
+	@echo ... src/easingStyles.s
 	@echo ... src/gameRules.obj
 	@echo ... src/gameRules.i
 	@echo ... src/gameRules.s
