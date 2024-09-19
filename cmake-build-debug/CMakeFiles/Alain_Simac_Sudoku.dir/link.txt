@@ -1,3 +1,0 @@
-"C:\Program Files\JetBrains\CLion 2024.2.1\bin\cmake\win\x64\bin\cmake.exe" -E rm -f CMakeFiles\Alain_Simac_Sudoku.dir/objects.a
-C:\PROGRA~1\JETBRA~1\CLION2~1.1\bin\mingw\bin\ar.exe qc CMakeFiles\Alain_Simac_Sudoku.dir/objects.a @CMakeFiles\Alain_Simac_Sudoku.dir\objects1.rsp
-C:\PROGRA~1\JETBRA~1\CLION2~1.1\bin\mingw\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\Alain_Simac_Sudoku.dir/objects.a -Wl,--no-whole-archive -o Alain_Simac_Sudoku.exe -Wl,--out-implib,libAlain_Simac_Sudoku.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Alain_Simac_Sudoku.dir\linkLibs.rsp

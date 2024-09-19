@@ -3,6 +3,7 @@
 
 #include "Cell.h"
 #include "Grid.h"
+#include "easingStyles.h"
 
 void clearConsole() {
     system("cls");
@@ -31,4 +32,9 @@ Cell* getCellAtPoint(const Grid* grid, const SDL_Point* point) {
 
 float lerp(float a, float b, float t) {
     return a + t * (b - a);
+}
+
+float easedLerp(float a, float b, float t, EasingStyle easing) {
+    t = ease(t, easing);
+    return lerp(a, b, t);
 }

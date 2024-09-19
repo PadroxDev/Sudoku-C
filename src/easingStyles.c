@@ -1,5 +1,74 @@
 #include "easingStyles.h"
 
+float ease(float t, EasingStyle easing) {
+    switch(easing) {
+        case Linear:
+            return t;
+        case InSine:
+            return easeInSine(t);
+        case OutSine:
+            return easeOutSine(t);
+        case InOutSine:
+            return easeInOutSine(t);
+        case InQuad:
+            return easeInQuad(t);
+        case OutQuad:
+            return easeOutQuad(t);
+        case InOutQuad:
+            return easeInOutQuad(t);
+        case InCubic:
+            return easeInCubic(t);
+        case OutCubic:
+            return easeOutCubic(t);
+        case InOutCubic:
+            return easeInOutCubic(t);
+        case InQuart:
+            return easeInQuart(t);
+        case OutQuart:
+            return easeOutQuart(t);
+        case InOutQuart:
+            return easeInOutQuart(t);
+        case InQuint:
+            return easeInQuint(t);
+        case OutQuint:
+            return easeOutQuint(t);
+        case InOutQuint:
+            return easeInOutQuint(t);
+        case InExpo:
+            return easeInExpo(t);
+        case OutExpo:
+            return easeOutExpo(t);
+        case InOutExpo:
+            return easeInOutExpo(t);
+        case InCirc:
+            return easeInCirc(t);
+        case OutCirc:
+            return easeOutCirc(t);
+        case InOutCirc:
+            return easeInOutCirc(t);
+        case InBack:
+            return easeInBack(t);
+        case OutBack:
+            return easeOutBack(t);
+        case InOutBack:
+            return easeInOutBack(t);
+        case InElastic:
+            return easeInElastic(t);
+        case OutElastic:
+            return easeOutElastic(t);
+        case InOutElastic:
+            return easeInOutElastic(t);
+        case InBounce:
+            return easeInBounce(t);
+        case OutBounce:
+            return easeOutBounce(t);
+        case InOutBounce:
+            return easeInOutBounce(t);
+        default:
+            return 0;
+    }
+}
+
 float easeInSine(float x) {
     return 1 - cos((x * k_pi) / 2);
 }

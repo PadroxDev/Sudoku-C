@@ -17,6 +17,9 @@ extern const Uint32 k_rendererFlags;
 
 extern const SDL_Color k_defaultBgColor;
 
+// TweenService
+extern const int k_tweenServceMaxCapacity;
+
 // Fonts
 extern const unsigned short int k_fontSize;
 

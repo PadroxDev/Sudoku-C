@@ -1,30 +1,30 @@
 #include <SDL.h>
-#include "InputHandler.h"
-
 #include <stdio.h>
 
+#include "InputHandler.h"
+#include "App.h"
 #include "Cell.h"
 #include "gameRules.h"
 #include "helpers.h"
 
-void initializeInputHandler(InputHandler* inputHandler, Grid* grid) {
+void initializeInputHandler(InputHandler* inputHandler, App* app) {
     inputHandler->selectedCell = NULL;
-    inputHandler->grid = grid;
+    inputHandler->app = app;
 }
 
 void onLeftMouseButton(InputHandler* inputHandler, const SDL_MouseButtonEvent* mouseEvent) {
     SDL_Point point = {mouseEvent->x, mouseEvent->y};
 
     if(isInBoardBounds(point.x, point.y)) {
-        Cell* cell = getCellAtPoint(inputHandler->grid, &point);
+        Cell* cell = getCellAtPoint(inputHandler->app->grid, &point);
 
         if(cell == NULL) return;
 
         if(inputHandler->selectedCell != NULL)
-            deselectCell(inputHandler->selectedCell);
+            deselectCell(inputHandler->selectedCell, inputHandler->app->tweenService);
 
         inputHandler->selectedCell = cell;
-        selectCell(cell);
+        selectCell(cell, inputHandler->app->tweenService);
     }
 }
 

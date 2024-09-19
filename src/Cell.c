@@ -7,6 +7,8 @@
 #include "constants.h"
 #include "resources.h"
 #include "Spritesheet.h"
+#include "TweenBuilder.h"
+#include "TweenService.h"
 
 void initializeCell(Cell* cell, unsigned short int value, unsigned short int x, unsigned short int y,
                     unsigned short int hidden) {
@@ -37,12 +39,36 @@ void draw(const Cell* cell, SDL_Renderer* renderer) {
     }
 }
 
-void selectCell(Cell* cell) {
-    cell->rect->y -= 15;
+float getCellPosY(Cell* cell) {
+    return cell->rect->y;
 }
 
-void deselectCell(Cell* cell) {
-    cell->rect->y += 15;
+void setCellPosY(Cell* cell, float value) {
+    cell->rect->y = value;
+}
+
+void selectCell(Cell* cell, TweenService* tweenService) {
+    // Stop if deselect tween is occuring
+    TweenBuilder* builder = createTweenFromService(tweenService);
+    tweenBuilderWithTarget(builder, cell);
+    tweenBuilderWithTo(builder, cell->rect->y - 10);
+    tweenBuilderWithDuration(builder, .15f);
+    tweenBuilderWithGetter(builder, getCellPosY);
+    tweenBuilderWithSetter(builder, setCellPosY);
+    tweenBuilderWithEasingStyle(builder, OutBack);
+    buildTween(builder);
+}
+
+void deselectCell(Cell* cell, TweenService* tweenService) {
+    // Stop if select tween is occuring
+    TweenBuilder* builder = createTweenFromService(tweenService);
+    tweenBuilderWithTarget(builder, cell);
+    tweenBuilderWithTo(builder, cell->rect->y + 10);
+    tweenBuilderWithDuration(builder, .1f);
+    tweenBuilderWithGetter(builder, getCellPosY);
+    tweenBuilderWithSetter(builder, setCellPosY);
+    tweenBuilderWithEasingStyle(builder, OutQuad);
+    buildTween(builder);
 }
 
 void printCell(const Cell* cell) {

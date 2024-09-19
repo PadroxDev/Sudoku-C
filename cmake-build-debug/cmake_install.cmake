@@ -1,4 +1,4 @@
-# Install script for directory: D:/RUBIKA/C/Alain_Simac_Sudoku
+# Install script for directory: D:/Projets/RUBIKA/C/Alain_Simac_Sudoku
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -45,5 +45,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "D:/RUBIKA/C/Alain_Simac_Sudoku/cmake-build-debug/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "D:/Projets/RUBIKA/C/Alain_Simac_Sudoku/cmake-build-debug/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

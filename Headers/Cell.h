@@ -4,6 +4,8 @@
 struct SDL_Rect;
 struct SDL_Renderer;
 
+typedef struct TweenService TweenService;
+
 typedef struct Cell {
     int value;
     int x, y;
@@ -16,8 +18,8 @@ void initializeCell(Cell* cell, unsigned short int value, unsigned short int x,
 
 void draw(const Cell* cell, struct SDL_Renderer* renderer);
 
-void selectCell(Cell* cell);
-void deselectCell(Cell* cell);
+void selectCell(Cell* cell, TweenService* tweenService);
+void deselectCell(Cell* cell, TweenService* tweenService);
 
 void disposeCell(const Cell* cell);
 

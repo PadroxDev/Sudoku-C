@@ -8,6 +8,7 @@ struct SDL_Window;
 struct SDL_Renderer;
 struct SDL_Surface;
 struct SDL_Texture;
+typedef struct TweenService TweenService;
 
 typedef struct App {
     unsigned int width, height;
@@ -17,6 +18,7 @@ typedef struct App {
     SDL_Renderer* renderer;
 
     struct Timer* timer;
+    TweenService* tweenService;
     struct InputHandler* input;
     struct Grid* grid;
 

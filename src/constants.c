@@ -16,6 +16,9 @@ const Uint32 k_imageInitFlags = IMG_INIT_PNG | IMG_INIT_JPG;
 
 const SDL_Color k_defaultBgColor = {50, 50, 50, 255};
 
+// TweenService
+const int k_tweenServceMaxCapacity = 60;
+
 // Fonts
 const unsigned short int k_fontSize = 24;
 

@@ -8,11 +8,10 @@
 #include "Grid.h"
 #include "App.h"
 
-#include "easingStyles.h"
-#include "helpers.h"
 #include "InputHandler.h"
 #include "resources.h"
 #include "Timer.h"
+#include "TweenService.h"
 
 int initializeApplication(App* app, unsigned int width, unsigned int height) {
     app->width = width;
@@ -22,12 +21,15 @@ int initializeApplication(App* app, unsigned int width, unsigned int height) {
     app->timer = (Timer*)malloc(sizeof(Timer));
     initializeTimer(app->timer);
 
+    app->tweenService = (TweenService*)malloc(sizeof(TweenService));
+    initializeTweenService(app->tweenService);
+
     app->grid = (Grid*)malloc(sizeof(Grid));
     initializeGrid(app->grid, k_width, k_height);
     setupCells(app->grid);
 
     app->input = (InputHandler*)malloc(sizeof(InputHandler));
-    initializeInputHandler(app->input, app->grid);
+    initializeInputHandler(app->input, app);
 
     if(SDL_Init(k_sdlInitFlags) < 0) {
         printf("SDL could not initialize! SDL_Error: %s\n", SDL_GetError());
@@ -100,7 +102,9 @@ void handleEvents(App* app) {
     }
 }
 
-void update(App* app) {}
+void update(App* app) {
+    updateTweenService(app->tweenService, app->timer);
+}
 
 void render(App* app) {
     SDL_SetRenderDrawColor(app->renderer, k_defaultBgColor.r, k_defaultBgColor.g, k_defaultBgColor.b, k_defaultBgColor.a);
@@ -140,6 +144,9 @@ void disposeApplication(const App* app) {
 
     if(app->timer != NULL)
         free(app->timer);
+
+    if(app->tweenService != NULL)
+        disposeTweenService(app->tweenService);
 
     if(app->renderer != NULL)
         SDL_DestroyRenderer(app->renderer);

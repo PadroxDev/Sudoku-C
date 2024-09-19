@@ -46,7 +46,15 @@ add_executable(Alain_Simac_Sudoku src/main.c
         src/InputHandler.c
         Headers/InputHandler.h
         src/easingStyles.c
-        Headers/easingStyles.h)
+        Headers/easingStyles.h
+        src/TweenService.c
+        Headers/TweenService.h
+        src/Tween.c
+        Headers/Tween.h
+        src/TweenArray.c
+        Headers/TweenArray.h
+        src/TweenBuilder.c
+        Headers/TweenBuilder.h)
 
 target_link_libraries(${PROJECT_NAME} SDL2main SDL2)
 target_link_libraries(${PROJECT_NAME} SDL2_ttf)
